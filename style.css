@@ -1,0 +1,193 @@
+.{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Confiance */
+.trust .logos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.trust .logos img{
+    width: 80px;
+    height: auto;
+    opacity: 0.7;
+}
+.trust .logos img:hover{
+    opacity: 1;
+}
+
+/* Boutons */
+.btn-primary {
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Header */
+.header {
+    background:rgb(84, 84, 200);
+    border-bottom: 1px solid #eee;
+}
+
+.nav {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+}
+
+/* Hero */
+.hero {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero img {
+    max-width: 420px;
+}
+
+/* Trust */
+.trust {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.logos img:hover {
+    opacity: 1;
+}
+
+/* Value */
+.value {
+    background:rgb(84, 84, 200);
+    padding: 60px 20px;
+    display: flex;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+.value img {
+    width: 300px;
+    border-radius: 8px;
+}
+
+/* Benefits */
+.benefits {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.benefit {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.benefit.reverse {
+    flex-direction: row-reverse;
+}
+.benefit img { 
+    width: 260px;
+}
+
+/* Highlight */
+.highlight {
+    text-align: center;
+    padding: 60px 20px;
+}
+.highlight img {
+    width: 350px;
+}
+
+/* Resources */
+.resources {
+    display: flex;
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+.card img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* Testimonial */
+.testimonial {
+    background: rgb(84, 84, 200);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+.testimonial img {
+    width: 80px;
+    border-radius: 50%;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Footer */
+.footer {
+    background:rgb(84, 84, 200);
+    color: white;
+    padding: 40px 20px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 40px;
+    margin: 20px 0;
+}
+
+.footer ul {
+    list-style: none;
+}
+
+
