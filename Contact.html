@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Digital House Company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--Header-->
+    <header class="header">
+        <nav class="nav">
+            <h2 class="logo"><a href="DHCindex.html" style="text-decoration: none; color: inherit;">Digital House Company</a></h2>
+            <ul class="nav-links">
+                <li><a href="webinaires.html">Webinaires</a></li>
+                <li><a href="experts.html">Experts</a></li>
+                <li><a href="ressources.html">Ressources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="btn-primary" onclick="window.location.href='inscription.html'">S'inscrire</button>
+        </nav>
+    </header>
+
+    <!--Contenu principal-->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>Contactez-nous</h1>
+            <p>Notre équipe est là pour vous accompagner</p>
+        </div>
+    </section>
+
+    <section class="contact-container">
+        <div class="contact-info">
+            <h2>Parlons de votre projet</h2>
+            <p>
+                Que vous souhaitiez organiser un webinaire personnalisé ou obtenir 
+                un accompagnement, nous sommes à votre écoute.
+            </p>
+
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <h3>📧 Email</h3>
+                    <p>contact@digitalhousecompany.com</p>
+                    <p class="method-detail">Réponse sous 24h</p>
+                </div>
+
+                <div class="contact-method">
+                    <h3>📞 Téléphone</h3>
+                    <p>+32 2 23 45 67 89</p>
+                    <p class="method-detail">Lun-Ven : 9h-18h</p>
+                </div>
+
+                <div class="contact-method">
+                    <h3>📍 Adresse</h3>
+                    <p>Rue de stalle 292</p>
+                    <p>1180 Uccle</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+            <form class="contact-form" id="contactForm">
+                <h3>Envoyez-nous un message</h3>
+                
+                <div class="form-group">
+                    <label for="name">Nom complet *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Entreprise</label>
+                    <input type="text" id="company" name="company">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Sujet *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Sélectionnez un sujet</option>
+                        <option value="webinaire">Webinaire</option>
+                        <option value="consulting">Consulting</option>
+                        <option value="formation">Formation</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Je souhaite recevoir les actualités</label>
+                </div>
+
+                <button type="submit" class="btn-primary btn-large">Envoyer</button>
+                
+                <p class="form-note">* Champs obligatoires</p>
+            </form>
+        </div>
+    </section>
+
+    <!--FAQ-->
+    <section class="faq-quick">
+        <h2>Questions fréquentes</h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h4>Formations en entreprise ?</h4>
+                <p>Oui, nous organisons des sessions personnalisées.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Niveau requis ?</h4>
+                <p>Nos webinaires s'adressent à tous les niveaux.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Sessions enregistrées ?</h4>
+                <p>Oui, vous recevez l'enregistrement.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Accompagnement individuel ?</h4>
+                <p>Nos experts sont disponibles sur demande.</p>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <footer class="footer">
+        <div class="footer-about">
+            <p>
+                Digital House Company accompagne les développeurs et équipes techniques
+                dans l'adoption concrète de l'intelligence artificielle.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <ul>
+                <li><a href="webinaires.html">Webinaires</a></li>
+                <li><a href="#">Consulting</a></li>
+                <li><a href="#">Formations</a></li>
+                <li><a href="ressources.html">Ressources</a></li>
+            </ul>
+
+            <ul>
+                <li><a href="#">À propos</a></li>
+                <li><a href="#">Carrières</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#">Politique de confidentialité</a></li>
+            </ul>
+            <small>© 2010 – 2026 Digital House Company – Mentions légales</small>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Merci ! Nous vous répondrons bientôt.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

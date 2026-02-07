@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S'inscrire - Digital House Company</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!--Header-->
+    <header class="header">
+        <nav class="nav">
+            <h2 class="logo"><a href="DHCindex.html" style="text-decoration: none; color: inherit;">Digital House Company</a></h2>
+            <ul class="nav-links">
+                <li><a href="webinaires.html">Webinaires</a></li>
+                <li><a href="experts.html">Experts</a></li>
+                <li><a href="ressources.html">Ressources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="btn-primary" onclick="window.location.href='inscription.html'">S'inscrire</button>
+        </nav>
+    </header>
+
+    <!--Contenu principal-->
+    <section class="signup-hero">
+        <div class="signup-content">
+            <h1>Rejoignez Digital House Company</h1>
+            <p>Accédez gratuitement à nos webinaires et ressources exclusives</p>
+        </div>
+    </section>
+
+    <section class="signup-container">
+        <div class="signup-benefits">
+            <h2>Ce que vous obtenez</h2>
+            
+            <div class="benefit-item">
+                <span class="benefit-icon">🎓</span>
+                <div>
+                    <h3>Webinaires gratuits</h3>
+                    <p>Sessions pratiques avec des experts</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span class="benefit-icon">📚</span>
+                <div>
+                    <h3>Ressources exclusives</h3>
+                    <p>Guides et templates pour développeurs</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span class="benefit-icon">💬</span>
+                <div>
+                    <h3>Communauté active</h3>
+                    <p>Échangez avec d'autres développeurs</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span class="benefit-icon">📧</span>
+                <div>
+                    <h3>Newsletter</h3>
+                    <p>Actualités IA et bonnes pratiques</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="signup-form-wrapper">
+            <form class="signup-form" id="signupForm">
+                <h3>Créez votre compte gratuit</h3>
+                
+                <div class="form-group">
+                    <label for="firstName">Prénom *</label>
+                    <input type="text" id="firstName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Nom *</label>
+                    <input type="text" id="lastName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mot de passe *</label>
+                    <input type="password" id="password" required minlength="8">
+                    <small>Minimum 8 caractères</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="role">Votre rôle *</label>
+                    <select id="role" required>
+                        <option value="">Sélectionnez</option>
+                        <option value="developer">Développeur</option>
+                        <option value="senior">Senior Developer</option>
+                        <option value="lead">Tech Lead</option>
+                        <option value="manager">Manager</option>
+                    </select>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">J'accepte les conditions *</label>
+                </div>
+
+                <button type="submit" class="btn-primary btn-large">Créer mon compte</button>
+                
+                <p class="form-note">* Champs obligatoires</p>
+
+                <div class="signup-divider">
+                    <span>ou</span>
+                </div>
+
+                <button type="button" class="btn-social">Continuer avec Google</button>
+                <button type="button" class="btn-social">Continuer avec GitHub</button>
+
+                <p class="signin-link">
+                    Vous avez déjà un compte ? <a href="#">Se connecter</a>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <footer class="footer">
+        <div class="footer-about">
+            <p>
+                Digital House Company accompagne les développeurs et équipes techniques
+                dans l'adoption concrète de l'intelligence artificielle.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <ul>
+                <li><a href="webinaires.html">Webinaires</a></li>
+                <li><a href="#">Consulting</a></li>
+                <li><a href="#">Formations</a></li>
+                <li><a href="ressources.html">Ressources</a></li>
+            </ul>
+
+            <ul>
+                <li><a href="#">À propos</a></li>
+                <li><a href="#">Carrières</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#">Politique de confidentialité</a></li>
+            </ul>
+            <small>© 2010 – 2026 Digital House Company – Mentions légales</small>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Bienvenue ! Votre compte a été créé.');
+            window.location.href = 'index.html';
+        });
+    </script>
+
+</body>
+</html>
